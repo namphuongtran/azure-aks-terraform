@@ -87,6 +87,7 @@ module "win_vm" {
   resource_group_name  = module.rg.resource_group_name
   default_tags         = var.default_tags
   network_interface_id = module.vnet.network_interface_id
+  admin_password       = var.vm_admin_password
 }
 
 locals {

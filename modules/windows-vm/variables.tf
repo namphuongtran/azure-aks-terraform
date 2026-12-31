@@ -23,3 +23,9 @@ variable "network_interface_id" {
   type = string
   description = "The network interface "
 }
+
+variable "admin_password" {
+  type = string
+  description = "The password of the VM administrator"
+  sensitive = true
+}
