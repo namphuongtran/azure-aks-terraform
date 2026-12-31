@@ -100,3 +100,9 @@ variable "storage_shares" {
     }
   }
 }
+
+variable "vm_admin_password" {
+  description = "The password of the Windows VM administrator. Set it with TF_VAR_vm_admin_password."
+  type = string
+  sensitive = true
+}

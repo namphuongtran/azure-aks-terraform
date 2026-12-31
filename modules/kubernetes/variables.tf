@@ -160,11 +160,8 @@ variable "azure_kubernetes_rbac_administrators" {
 variable "azure_kubernetes_rbac_cluster_administrators" {
   type    = set(string)
   default = ["a47b8321-604b-4c06-8672-ab68441cfc5b"]
-  # a47b8321-604b-4c06-8672-ab68441cfc5b - nam.tranphuong@outlook.com
 }
 
 variable "authorized_ip_ranges" {
-  default =[       
-          #"14.232.228.201/32"       # Nam's House
-  ]
+  default = []
 }

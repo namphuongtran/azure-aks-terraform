@@ -4,7 +4,7 @@ resource "azurerm_windows_virtual_machine" "winvm" {
   location            = var.location
   size                = "Standard_F2"
   admin_username      = "adminuser"
-  admin_password      = "P@$$w0rd1234!"
+  admin_password      = var.admin_password
   
   network_interface_ids = [
     var.network_interface_id

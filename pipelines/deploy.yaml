@@ -49,6 +49,8 @@ stages:
         commandOptions: '-no-color'
         provider: 'azurerm'
         environmentServiceNameAzureRM: 'pisharp'
+      env:
+        TF_VAR_vm_admin_password: $(vmAdminPassword) # a secret variable of the pipeline
       enabled: true
 
     - task: TerraformTaskV4@4
@@ -58,6 +60,8 @@ stages:
         workingDirectory: '$(Pipeline.Workspace)'
         provider: 'azurerm'
         environmentServiceNameAzureRM: 'pisharp'
+      env:
+        TF_VAR_vm_admin_password: $(vmAdminPassword) # a secret variable of the pipeline
       enabled: true
 
     - task: TerraformTaskV4@4
@@ -68,4 +72,6 @@ stages:
         commandOptions: '-no-color'
         provider: 'azurerm'
         environmentServiceNameAzureRM: 'pisharp'
+      env:
+        TF_VAR_vm_admin_password: $(vmAdminPassword) # a secret variable of the pipeline
       enabled: false
